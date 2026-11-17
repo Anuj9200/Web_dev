@@ -1,0 +1,43 @@
+<!-- Event -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(42, 25, 25); color: white;">
+    
+    <div id="grandparent" style="height: 300px; width: 300px; background-color: orange; display: flex; justify-content: center; align-items: center;">
+        <div id="parent" style="height: 200px; width: 200px; background-color: red; display: flex; justify-content: center; align-items: center;">
+            <div id="child" style="height: 100px; width: 100px; background-color: green;">
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        
+        const Grandparent = document.getElementById("grandparent");
+        Grandparent.addEventListener('click', ()=>{
+            console.log("GrandParent is Clicked");
+        }, false) 
+
+        const parent = document.getElementById("parent");
+        parent.addEventListener('click', ()=>{
+            console.log("Parent is Clicked");
+        })  // already false by default
+
+        const child = document.getElementById("child");
+        child.addEventListener('click', ()=>{
+            console.log("child is Clicked");
+        })  // already false by default
+
+        // By Default :: Capture phase off(false) rehta hai :: Event hai usko down to up (called bubbling phase) mein trigger kiya jayega
+
+
+    </script>
+
+</body>
+</html>

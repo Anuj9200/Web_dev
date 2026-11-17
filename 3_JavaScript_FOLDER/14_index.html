@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: black; color: white;">
+
+    <h1 id="first">Hello Anuj Tiwari</h1>
+
+    <ul id="listing">
+        
+    </ul>
+
+    <script>
+        // add new element
+        const newElement = document.createElement("h2");
+        newElement.textContent = "Anuj is Coming";
+        newElement.id = "second";
+
+        console.log(newElement);
+
+        // document.write(newElement.innerHTML);
+        const element = document.getElementById("first");
+        element.after(newElement);  // element.append(x)       → x goes INSIDE element
+                                    // element.after(x)        → x goes immediately AFTER element
+                                    // element.before(x)        → x goes before element
+                                    // document.body.append(x) → x goes at the END of body
+
+        // add new element before all elements
+        const newElement2 = document.createElement("h3");
+        newElement2.textContent = "Diwali aa rhi hai";
+        newElement2.id = "third";
+        // newElement2.className = "holi";
+        // newElement2.className += " diwali";  // use space to give two class name
+        newElement2.classList.add("holi", "diwali");
+
+        console.dir(newElement2);
+
+        newElement2.style.backgroundColor = "pink";
+        newElement2.style.fontSize = "30px";
+
+        element.before(newElement2);
+
+
+        // add element at inside list
+        const list1 = document.createElement("li");
+        list1.textContent = "Milk";
+        const list2 = document.createElement("li");
+        list2.textContent = "Cake";
+        const list3 = document.createElement("li");
+        list3.textContent = "Rasmalai";
+        const list4 = document.createElement("li");  // Isko Milk ke baad add krna hai
+        list4.textContent = "Panner";
+
+        // const unorderlist = document.getElementById("listing");
+        // unorderlist.append(list1);
+        // unorderlist.append(list2);
+        // unorderlist.prepend(list3);
+
+        // // list1.after(list4);
+        // unorderlist.children[1].after(list(4));  // if in case list 4 is not directly accessible
+
+        const arr = ["milk", "Halwa", "paneer", "tofu", "tea"];
+
+        const unorderlist = document.getElementById("listing");
+
+        for(let item of arr){
+            const list = document.createElement("li");
+            list.textContent = item;
+            unorderlist.append(list);
+        }
+
+
+
+
+    </script>
+
+</body>
+</html>

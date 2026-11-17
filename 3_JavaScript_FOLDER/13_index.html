@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documente</title>
+</head>
+<body>
+    <h1 style="background-color: orange; color: brown" id ="first">Strike is Coming Soon</h1>
+    <h2 id="second">It coming on dhanteras</h2>
+
+    <ul>
+        <li>fridge</li>
+        <li>cooler</li>
+        <li>press</li>
+    </ul>
+
+    <script>
+        let name = "Anuj";
+        let age = 20;
+        document.write(name);
+        document.write(age);
+
+
+        document.write("<br>")
+        let a = document.getElementById("second").innerText;
+        document.write(a);
+        console.log(a);
+
+
+        document.write("<br><br>")
+        document.write("List content :: <br>")
+        document.getElementById("first").style.backgroundColor = "pink";
+        let arr = document.getElementsByTagName("li");
+        arr[0].innerText = "akind";
+        for(let i=0; i<arr.length; i++){
+            document.write(arr[i].innerText);
+            document.write("<br>");
+        }
+
+
+        let ak = document.querySelector("h1");
+        ak.textContent = "Bhata are you coming";
+        console.log(ak.innerHTML);
+        
+        alert("something uncons ious");
+
+        
+
+    </script>
+
+</body>
+</html>

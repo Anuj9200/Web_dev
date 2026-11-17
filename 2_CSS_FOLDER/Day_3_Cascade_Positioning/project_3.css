@@ -1,0 +1,23 @@
+#container{
+    height: 300px;
+    width: 400px;
+    background-color: rgb(111, 17, 17);
+}
+
+.rect{
+    height: 140px;
+    width: 400px;
+    background-color: rgb(29, 29, 111);
+    position: relative;
+    top : 80px;
+}
+
+.circle{
+    height: 120px;
+    width: 120px;
+    background-color: white;
+    border-radius: 60px;
+    position: absolute;
+    left: 140px;
+    top: 10px;
+}

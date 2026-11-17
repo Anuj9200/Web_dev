@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="16_Project_8.css">
+</head>
+<body style="background-color: black; color: black; height: 100vh; position: relative;">
+    
+
+
+    <script>
+        const body = document.querySelector('body');
+
+        body.addEventListener('click', (e)=>{
+            console.log(e.clientX, e.clientY);
+
+            const circleElement = document.createElement('div');
+            circleElement.classList.add("circle");
+            circleElement.textContent = "Hi";
+
+            const color = ['red', 'blue', 'orange', 'pink', 'green', 'purple']
+            circleElement.style.backgroundColor = color[Math.floor(Math.random()*6)];
+
+            circleElement.style.top = `${e.clientY-25}px`;
+            circleElement.style.left = `${e.clientX-25}px`;
+
+            body.append(circleElement);
+
+            setTimeout(()=>{
+                circleElement.remove();
+            }, 3000);   // 3000 mini sec = 5 sec;
+        })
+
+
+    </script>
+
+</body>
+</html>

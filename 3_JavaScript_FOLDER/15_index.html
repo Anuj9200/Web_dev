@@ -1,0 +1,36 @@
+<!-- Event -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: black; color: white;">
+    
+    <!-- <h1 id="first" onclick="handleClick()">Hello Anuj Tiwari</h1> -->
+
+    <h1 id="first">Hello Anuj Tiwari</h1>
+ 
+
+    <script>
+        // function handleClick(){
+        //    const element = document.getElementById("first"); 
+        //    element.textContent = "Strike is Coming soon";
+        // }
+
+        const element = document.getElementById("first"); 
+
+        element.addEventListener('click', function(){
+            element.textContent = "Strike is Coming";
+        });
+
+        element.addEventListener('click', function(){
+            element.style.backgroundColor = "brown";
+        });
+        
+    </script>
+
+</body>
+</html>

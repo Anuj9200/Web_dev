@@ -1,0 +1,53 @@
+
+.container{
+    background-color: rgb(79, 168, 168);
+    height: 400px;
+    display: flex;
+    flex-direction: column;   
+    /* default mein flex ka direction : Row rehta hai */
+
+/* justify-content : main axis ke around kaam krta hai , main axis ko (flex ka direction) decide krega*/
+/* align-items : cross axis ke around kaam krta hai , cross axis main axis ka ulta hota hai */
+
+    justify-content: center;
+    align-items: center;
+
+/* flex-wrap : content next line mein aata jayega space ke hisaab ke */
+    flex-wrap:wrap; 
+    
+/* gap : children ke beech ke gap ko set krta hai */
+    gap: 5px; 
+}
+
+
+.box{
+    height: 150px;
+    width: 150px;
+    /* margin: 5px; */
+}
+.first{
+    background-color: orange;
+    /* flex-gorw : bache huye space ko le lega */
+    /* flex-grow: 2; */
+
+    /* flex-basis : ye box ki width (main axis)  ko over write kr deta hai */
+    /* flex-basis: 200px; */
+
+}
+
+.second{
+    background-color: green;
+    /* flex-grow: 2; */
+}
+
+.third{
+    background-color: red;
+    /* flex-shrink : ye class 4 times fast shrink kregi  */
+    /* flex-shrink: 4; */
+
+    /* align-self: flex-start; */
+}
+
+.fourth{
+    background-color: rgb(220, 28, 28);
+}

@@ -1,0 +1,47 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+.container{
+    display: grid;
+    height: 600px;
+    width: 800px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 5px;
+}
+
+.box{
+    background-color: rgb(62, 47, 25);
+}
+
+.one{ 
+    grid-row : 1/4; 
+}
+
+.two{
+    grid-column: 2/4;
+}
+
+.six{
+    grid-row: 2/4;
+    /* position change ho jati hai , to usko fix krdo */
+    grid-column: 4/5;   
+}
+
+.three{
+    background-color: red;
+}
+.four, .eight{
+    background-color: rgb(182, 238, 72);
+}
+
+.five, .seven{
+    background-color: red;
+}

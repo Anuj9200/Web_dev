@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: black; color: white; display: flex; justify-content: center; align-items: center; height: 100vh;">
+    <div id="parent">
+        <h1>Income tax Calculator</h1>
+        <form>
+            <label for="income">Salary : </label>
+            <input type="number" id="income" name="income" required>
+            <br><br>
+
+            <button type="Submit">Calculate Income</button>
+        </form>
+        <br><br>
+        <h2>Total Tax : </h2>
+
+    </div>
+
+
+    <script>
+        const form = document.querySelector('form');
+
+        form.addEventListener('submit', (e)=>{
+            e.preventDefault();
+            const income = document.getElementById("income");
+            const amount = parseInt(income.value);       // input hmesha string format mein he rehta hai
+
+            const result = document.querySelector('h2');
+            let totaltax = 0;
+            if(amount <= 1200000)
+                totaltax = 0;
+            else if(amount<=1600000){
+                totaltax = (amount-1200000)*0.15;
+            }
+            else if(amount<=2000000){
+                totaltax = (amount-1600000)*0.20 + 60000;
+            }
+            else if(amount<=2400000){
+                totaltax = (amount-2000000)*0.25 + 60000 + 80000;
+            }
+            else{
+                totaltax = (amount-2400000)*0.30 + 60000 + 80000 + 100000;
+            }
+
+            result.textContent = `Total Tax : ${totaltax}`;
+            form.reset();
+        })
+
+    </script>
+    
+</body>
+</html>

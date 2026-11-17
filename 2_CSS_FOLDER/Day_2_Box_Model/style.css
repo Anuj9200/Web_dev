@@ -1,0 +1,37 @@
+h1{
+    background-color: orange;
+    height: 300px;
+    width : 300px;
+
+    /* border-width : 5px;
+    border-style : solid;
+    border-color : green; */
+    border : 5px solid green;
+
+    padding: 10px 30px 40px 50px;
+    /* padding-left: 40px;
+    padding-top: 200px; 
+    margin-top : 10px; */
+    margin-top: 0px;
+    border-radius:10px;
+}
+
+h2{
+    background-color: pink;
+    border : 3px solid blue;
+    /* padding : 50px;
+    padding-left : 70px; */
+    padding : 50px 20px 90px 70px;
+    margin: 50px;
+}
+
+p{
+    background-color: aquamarine;
+    padding : 20px;
+    border : 2px solid royalblue;
+    margin : 50px;
+}
+
+
+
+

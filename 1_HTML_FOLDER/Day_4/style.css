@@ -1,0 +1,11 @@
+.second{
+    text-align: center;
+    color: white;
+    background-color: rgb(109, 104, 179);
+}
+
+#first{
+    text-align: right;
+    color : black;
+    background-color: yellow;
+}

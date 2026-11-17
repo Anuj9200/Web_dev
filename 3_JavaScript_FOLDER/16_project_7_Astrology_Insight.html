@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="16_Project_7.css">
+</head>
+<body>
+
+    <div id="container">
+        <h1>Astrology Insights</h1>
+        <form id="astroForm">
+            <label for="name">First Name : </label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+
+            <label for="sname">Surname : </label>
+            <input type="text" id="sname" name="sname" required>
+
+            <label for="day">Date of Birth (Day): </label>
+            <input type="number" id="day" name="day" min="1" max="31" required>
+
+            <label for="month">Month:</label>
+            <input type="number" id="month" name="month" min="1" max="12" required>
+
+            <label for="year">Year:</label>
+            <input type="number" id="year" name="year" min="1990" max="2026" required>
+
+            <!-- <input type="submit" value="Get Insights"> -->
+             <button style="width: 100%; height: 40px; font-size: 20px; font-weight: 600; color: white; background-color: rgb(122, 122, 223);" id="submit">get Insights</button>
+
+        </form>
+
+        <div class="result" id="result"></div>
+
+    </div>
+
+
+    <script>
+        const zodiacSigns = [
+            "Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio",
+            "Sagittarius","Capricorn","Aquarius","Pisces"
+        ];
+
+        //Based On Date
+        const compliments = [
+            "You have a naturally magnetic personality.",
+            "Your kindness makes you truly special.",
+            "You have a beautiful way of inspiring others.",
+            "Your confidence makes you shine.",
+            "You bring positive energy wherever you go.",
+            "Your creativity knows no bounds.",
+            "You have a heart full of warmth and compassion.",
+            "Your determination makes you unstoppable.",
+            "You have a unique charm that sets you apart.",
+            "Your presence makes the world a little brighter."
+        ];
+        
+        const victimCardCompliments = [
+            "You have a heart that deserves genuine love.",
+            "Your strength is greater than you realize.",
+            "You deserve the same kindness you give to others.",
+            "Your feelings are valid, and your voice matters.",
+            "You have the courage to grow through difficult times.",
+            "You are worthy of love without having to prove yourself.",
+            "Your sensitivity is a strength, not a weakness.",
+            "You deserve relationships built on trust and respect.",
+            "You are more than the challenges you've faced.",
+            "You deserve happiness, peace, and a fresh start."
+        ];
+
+        const recommendations = [
+            "Trust your intuition, but let logic guide your decisions.",
+            "Take time to nurture your mind, body, and soul.",
+            "Embrace new opportunities that help you grow.",
+            "Surround yourself with people who support your dreams.",
+            "Be patient with yourself; meaningful growth takes time.",
+            "Express your feelings honestly and openly.",
+            "Step outside your comfort zone and explore new possibilities.",
+            "Focus on progress rather than perfection.",
+            "Set healthy boundaries and protect your peace.",
+            "Believe in yourself, even when the path ahead is uncertain."
+        ];
+
+        const prediction = [
+            "A new opportunity may soon bring excitement into your life.",
+            "Trust your instincts when making important decisions.",
+            "Positive changes may be closer than you think.",
+            "Someone new could bring an interesting perspective into your life.",
+            "Your hard work may soon begin to pay off.",
+            "A small decision today could open the door to something bigger.",
+            "This is a good time to focus on your personal growth.",
+            "An unexpected conversation may lead to a valuable opportunity.",
+            "Be patient with your goals; progress is happening step by step.",
+            "A fresh start may bring the clarity you have been seeking."
+        ];
+
+        const form = document.getElementById('astroForm');
+
+        form.addEventListener('submit', (e)=>{
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const sname = document.getElementById('sname').value;
+            const day = parseInt(document.getElementById('day').value);
+            const month = parseInt(document.getElementById('month').value);
+            const year = parseInt(document.getElementById('year').value);
+
+
+            const text = `Hi ${name} ${sname}, Your Zodiac sign is ${zodiacSigns[month%10]}.
+             ${compliments[day%10]}. ${victimCardCompliments[year%10]}. ${recommendations[(day*month)%10]}. ${prediction[(month*year)%10]}`;
+
+             document.getElementById('result').textContent = text;
+        })
+
+
+
+    </script>
+    
+</body>
+</html> 

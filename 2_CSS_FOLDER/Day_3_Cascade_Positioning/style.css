@@ -1,0 +1,16 @@
+h1{
+    background-color: aqua;
+
+}
+
+.first{
+    background-color: green;
+}
+
+#one{
+    background-color: pink;
+}
+
+h2{
+    background-color: orange !important;
+}
